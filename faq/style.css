@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 18px;
+    background-color: papayawhip;
+    font-family: "Inconsolata", monospace;
+    margin: 50px;
+}
+
+.header {
+    display: grid;
+    grid-template-areas: 
+    'brand nav'
+    'brand nav';
+    grid-template-columns: 1fr 2fr;
+    font-family: "Skranji", system-ui;
+    color: palevioletred;
+    border-top: 3px solid rgb(197, 170, 127);
+    border-bottom: 3px solid rgb(197, 170, 127);
+    padding: 20px;
+    letter-spacing: 10px;
+}
+
+.header h1 {
+    grid-area: brand;
+
+}
+
+.nav ul {
+    grid-area: nav;
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+    text-align: center;
+    padding-top: 10px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    font-family: "Inconsolata", monospace;
+    font-weight: 600;
+    color: palevioletred;
+    letter-spacing: 5px;
+}
+
+.nav a:hover {
+    color: papayawhip;
+    background-color: palevioletred;
+    padding: 5px;
+}
+
+.faq {
+    padding: 50px;
+}
+
+.faq p {
+    font-size: 3rem;
+}
+
+.faq-1  {
+    display: grid;
+    grid-template-areas: 
+    'hero side'
+    'hero side';
+    grid-template-columns: 1fr 2fr;
+    padding: 10px;
+}
+
+.hero {
+    grid-area: hero;
+    padding-right: 10px;
+}
+
+.hero a {
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    font-weight: 600;
+}
+
+.hero a:hover {
+   color: palevioletred;
+}
+
+.side {
+    grid-area: side;
+    padding: 10px;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(255, 228, 196, 0.5);
+}
+
+.side p {
+    line-height: 25px;
+    font-size: 20px;
+}
+
+span {
+    color: palevioletred;
+    padding-left: 20px;
+}
+
+
+
+
+
+/* responsive breakpoint */
+@media (max-width: 1024px) {
+    .header h1 {
+        font-size: 18px;
+        justify-content: center;
+        align-content: center;
+    }
+
+    .nav ul {
+        padding-top: 5px;
+    }
+
+    .nav a {
+        padding: 0;
+    }
+}
+
+
+@media (max-width: 768px) {
+     .header h1 {
+        letter-spacing: 5px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .header h1 {
+    grid-column-start: 1;
+    grid-column-end: -1;
+    text-align: center;
+    padding-bottom: 15px;
+  }
+
+  .nav ul {
+    gap: 40px;
+    padding: 0 10px;
+  }
+
+  .faq-1 {
+    display: grid;
+    grid-template-areas: 
+    'hero hero'
+    'side side';
+  }
+
+  .hero {
+    grid-area: hero;
+  }
+
+  .side {
+    grid-area: side;
+    padding: 10px;
+    margin-top: 30px;
+  }
+}
